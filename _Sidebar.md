@@ -13,6 +13,7 @@
 - [Adapter Examples](Adapter-Examples)
 - [Backend Services](Backend-Services)
 - [Data Examples](Data-Examples)
+- [Migrating From Tiptap](Migrating-From-Tiptap)
 
 ## Operations
 

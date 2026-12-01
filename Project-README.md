@@ -15,6 +15,7 @@ Lexion is a framework-agnostic, headless rich text editor platform built on Pros
 - [Extensions Reference](Extensions-Reference)
 - [Adapter Examples](Adapter-Examples)
 - [Backend Services](Backend-Services)
+- [Migrating From Tiptap](Migrating-From-Tiptap)
 
 ## Quick Start
 Requires Node.js 22 (see `.nvmrc`; `>=20` is supported) and pnpm 9.15 (`corepack enable`).

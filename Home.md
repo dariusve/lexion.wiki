@@ -31,6 +31,7 @@ Lexion is a framework-agnostic, headless rich text editor platform built on Pros
 - [Adapter Examples](Adapter-Examples)
 - [Backend Services](Backend-Services)
 - [Data Examples](Data-Examples)
+- [Migrating From Tiptap](Migrating-From-Tiptap)
 
 ## Operations
 
