@@ -16,12 +16,12 @@ Lexion is a framework-agnostic, headless rich text editor platform built on Pros
 - `@lexion-rte/core`
 - `@lexion-rte/starter-kit`
 - `@lexion-rte/tools`
+- `@lexion-rte/ui`
 - public adapter packages
 
 ## Commercial Track
 
-- `@lexion-rte/ai`
-- `@lexion-rte/collab`
+- private commercial packages kept outside this public repository
 - hosted commercial services and future premium packages
 
 ## Reference

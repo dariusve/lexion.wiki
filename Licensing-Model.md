@@ -9,6 +9,7 @@ The following packages form the community distribution and are available under t
 - `@lexion-rte/core`
 - `@lexion-rte/starter-kit`
 - `@lexion-rte/tools`
+- `@lexion-rte/ui`
 - framework adapters such as `@lexion-rte/web`, `@lexion-rte/react`, `@lexion-rte/vue`, and the other adapter packages
 
 ## Commercial Track
@@ -43,4 +44,4 @@ Premium implementation code is kept out of the public workspace and is not publi
 
 ## Source of Truth
 
-The MIT license text lives in [LICENSE](../LICENSE.md); each published package also ships a copy. Commercial availability is described in [LICENSE-COMMERCIAL.md](https://github.com/dariusve/lexion/blob/main/LICENSE-COMMERCIAL.md).
+The MIT license text lives in [LICENSE](https://github.com/dariusve/lexion/blob/main/LICENSE.md); each published package also ships a copy. Commercial availability is described in [LICENSE-COMMERCIAL.md](https://github.com/dariusve/lexion/blob/main/LICENSE-COMMERCIAL.md).
