@@ -17,6 +17,8 @@ Lexion is a framework-agnostic, headless rich text editor platform built on Pros
 - `@lexion-rte/starter-kit`
 - `@lexion-rte/tools`
 - `@lexion-rte/ui`
+- `@lexion-rte/image-tools`
+- `@lexion-rte/wproofreader`
 - public adapter packages
 
 ## Commercial Track
@@ -32,6 +34,7 @@ Lexion is a framework-agnostic, headless rich text editor platform built on Pros
 - [Backend Services](Backend-Services)
 - [Data Examples](Data-Examples)
 - [Migrating to Lexion](Migrating)
+- [WProofreader](WProofreader)
 
 ## Operations
 

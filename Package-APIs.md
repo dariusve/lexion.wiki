@@ -414,6 +414,8 @@ controller.destroy(); // destroys the editor only if the controller created it
 - `createEditingToolbarItems({ items?, indent?, labels?, ... })`: indent, outdent, block quote, horizontal line, strikethrough, subscript and superscript buttons; `indent: "list"` uses `sinkListItem` / `liftListItem`.
 - `lexionTableColorPalette`, `tableBorderStyles`, `defaultTablePropertiesLabels`, `defaultInsertTableLabels`.
 - `lexionPopoverFormStyles`, `lexionFormClassNames`, `defaultLinkPopoverLabels`, `defaultImageUrlPopoverLabels`.
+- Default labels for translation: `defaultTextColorLabels`, `defaultBackgroundColorLabels`, `defaultImageToolbarLabels`, `defaultEditingToolbarLabels`, `defaultListPropertiesLabels`, `defaultSpecialCharactersLabels` (pass `labels` with any subset).
+- Class names and styles of the pickers, for custom styling: `lexionColorPickerClassNames` / `lexionColorPickerStyles`, `lexionTableGridClassNames` / `lexionTableGridStyles`, `lexionImageResizeClassNames` / `lexionImageResizeStyles`, `lexionSpecialCharactersClassNames` / `lexionEditingItemStyles`.
 - `showActiveLabel?: boolean` (dropdowns): the trigger shows the checked option's label.
 - `active?: boolean` on dropdown options: rendered as `menuitemradio` with `aria-checked`; computed automatically for commands with an active check.
 
@@ -824,7 +826,7 @@ const value = ref<JSONDocument>(doc);
 
 ### Notes
 - One instance per mounted view, started in the browser once the bundle loads and destroyed with the view; disabled while the view is read-only (`disableWhenReadOnly`).
-- Needs your own WebSpellChecker license. See the [package README](https://github.com/dariusve/lexion/blob/main/packages/wproofreader/README.md) and [WProofreader with Lexion](https://github.com/dariusve/lexion/blob/main/docs/WPROOFREADER.md).
+- Needs your own WebSpellChecker license. See the [package README](https://github.com/dariusve/lexion/blob/main/packages/wproofreader/README.md) and [WProofreader with Lexion](WProofreader).
 
 ## `@lexion-rte/tools`
 
