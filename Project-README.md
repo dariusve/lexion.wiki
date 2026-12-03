@@ -54,6 +54,7 @@ Other frameworks follow the same pattern; see [Getting Started](Getting-Started)
 - [Adapter Examples](Adapter-Examples)
 - [Backend Services](Backend-Services)
 - [Migrating From Tiptap](Migrating-From-Tiptap)
+- [WProofreader](https://github.com/dariusve/lexion/blob/main/docs/WPROOFREADER.md)
 
 ## Working on This Repository
 Requires Node.js 22 (see `.nvmrc`; `>=20` is supported) and pnpm 9.15 (`corepack enable`).
