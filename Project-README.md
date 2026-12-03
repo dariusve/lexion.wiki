@@ -6,7 +6,7 @@ Lexion is a framework-agnostic, headless rich text editor platform built on Pros
 
 - **One editor core, any framework.** Adapters for plain DOM, React, Vue 3, Vue 2, Angular, Svelte, Solid, Astro, Next.js and Nuxt share a single view implementation.
 - **Everything is an extension.** `StarterKit` gives a complete editor (headings, lists, links, images, code blocks, history, Markdown shortcuts, paste cleanup); tables, task lists, mentions, slash commands, placeholders, text formatting and code highlighting are opt-in.
-- **Tiptap-style API.** `Node.create` / `Mark.create` / `Extension.create`, `editor.chain()`, `editor.can()`, `isActive()`, events, and [Tiptap JSON interop](Migrating-From-Tiptap).
+- **Familiar extension API.** `Node.create` / `Mark.create` / `Extension.create`, `editor.chain()`, `editor.can()`, `isActive()`, events, and [camelCase JSON interop](Migrating) for documents from other ProseMirror-based editors.
 - **JSON in, JSON out.** Convert to HTML, text and Markdown in the browser or on a server without jsdom.
 
 ## Usage
@@ -53,7 +53,7 @@ Other frameworks follow the same pattern; see [Getting Started](Getting-Started)
 - [Extensions Reference](Extensions-Reference)
 - [Adapter Examples](Adapter-Examples)
 - [Backend Services](Backend-Services)
-- [Migrating From Tiptap](Migrating-From-Tiptap)
+- [Migrating to Lexion](Migrating)
 - [WProofreader](https://github.com/dariusve/lexion/blob/main/docs/WPROOFREADER.md)
 
 ## Working on This Repository
@@ -130,7 +130,7 @@ Community packages (MIT):
 | --- | --- |
 | [`@lexion-rte/core`](https://github.com/dariusve/lexion/blob/main/packages/core/README.md) | Headless editor: state, schema composition, commands, extensions, events |
 | [`@lexion-rte/starter-kit`](https://github.com/dariusve/lexion/blob/main/packages/starter-kit/README.md) | `StarterKit` and opt-in editing extensions |
-| [`@lexion-rte/tools`](https://github.com/dariusve/lexion/blob/main/packages/tools/README.md) | HTML, text, Markdown and Tiptap JSON conversion, browser and server |
+| [`@lexion-rte/tools`](https://github.com/dariusve/lexion/blob/main/packages/tools/README.md) | HTML, text, Markdown and camelCase JSON conversion, browser and server |
 | [`@lexion-rte/ui`](https://github.com/dariusve/lexion/blob/main/packages/ui/README.md) | Toolbar, bubble/floating menus, suggestion menu, drag handle |
 | [`@lexion-rte/web`](https://github.com/dariusve/lexion/blob/main/packages/web/README.md) | Plain DOM editor and the shared view controller |
 | [`react`](https://github.com/dariusve/lexion/blob/main/packages/react/README.md), [`vue`](https://github.com/dariusve/lexion/blob/main/packages/vue/README.md), [`vue2`](https://github.com/dariusve/lexion/blob/main/packages/vue2/README.md), [`angular`](https://github.com/dariusve/lexion/blob/main/packages/angular/README.md), [`svelte`](https://github.com/dariusve/lexion/blob/main/packages/svelte/README.md), [`solid`](https://github.com/dariusve/lexion/blob/main/packages/solid/README.md), [`astro`](https://github.com/dariusve/lexion/blob/main/packages/astro/README.md), [`next`](https://github.com/dariusve/lexion/blob/main/packages/next/README.md), [`nuxt`](https://github.com/dariusve/lexion/blob/main/packages/nuxt/README.md) | Framework adapters (`@lexion-rte/<name>`) |
