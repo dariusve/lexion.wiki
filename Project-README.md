@@ -46,6 +46,7 @@ Other frameworks follow the same pattern; see [Getting Started](Getting-Started)
 
 ## Developer Docs
 - [Getting Started](Getting-Started)
+- [Start from HTML](Start-From-HTML) (apps that store HTML; Vue 2 first)
 - [Lexion Overview](Lexion-Overview)
 - [Architecture Guide](Architecture-Guide)
 - [Licensing Model](Licensing-Model)

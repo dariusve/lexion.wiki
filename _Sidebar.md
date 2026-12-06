@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Start From HTML](Start-From-HTML)
 - [Lexion Overview](Lexion-Overview)
 - [Architecture Guide](Architecture-Guide)
 - [Licensing Model](Licensing-Model)
